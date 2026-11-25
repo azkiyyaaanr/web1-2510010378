@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "nama": "Kain Motif Gigi Haruan",
+    "kategori": "kain",
+    "harga": 185000,
+    "gambar": "img/gigi-haruan.svg",
+    "deskripsi":
+      "Kain katun 2 meter bermotif zig-zag menyerupai gigi ikan haruan."
+  },
+  {
+    "id": 2,
+    "nama": "Kain Motif Kambang Kacang",
+    "kategori": "kain",
+    "harga": 175000,
+    "gambar": "img/kambang-kacang.svg",
+    "deskripsi":
+      "Motif bunga kacang yang melambangkan keakraban dan kerukunan."
+  },
+  {
+    "id": 3,
+    "nama": "Selendang Iris Pudak",
+    "kategori": "aksesoris",
+    "harga": 120000,
+    "gambar": "img/iris-pudak.svg",
+    "deskripsi":
+      "Selendang ringan bermotif irisan daun pudak (pandan)."
+  },
+  {
+    "id": 4,
+    "nama": "Kain Motif Bayam Raja",
+    "kategori": "kain",
+    "harga": 190000,
+    "gambar": "img/bayam-raja.svg",
+    "deskripsi":
+      "Kain sasirangan motif Bayam Raja dengan corak khas budaya Banjar."
+  },
+  {
+    "id": 5,
+    "nama": "Kain Motif Naga Balimbur",
+    "kategori": "kain",
+    "harga": 195000,
+    "gambar": "img/naga-balimbur.svg",
+    "deskripsi":
+      "Kain sasirangan motif Naga Balimbur dengan pola tradisional khas Kalimantan Selatan."
+  }
+]
